@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android" >
+
+    <item>
+        <animated-rotate android:drawable="@mipmap/icon_shuaxin2"/>
+    </item>
+
+</layer-list>

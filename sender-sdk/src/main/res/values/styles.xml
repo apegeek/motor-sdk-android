@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.MotorSDK" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/navi_main</item>
+        <item name="colorPrimaryVariant">@color/navi_blue_balck</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/commonBlue</item>
+        <item name="colorSecondaryVariant">@color/commonBlueP</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/whitebg</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/black_text</item>
+        <item name="colorOnError">@color/red</item>
+        
+        <!-- Customize buttons -->
+        <item name="materialButtonStyle">@style/Widget.MotorSDK.Button</item>
+    </style>
+    
+    <style name="Widget.MotorSDK.Button" parent="Widget.MaterialComponents.Button">
+        <item name="cornerRadius">8dp</item>
+        <item name="android:paddingVertical">12dp</item>
+    </style>
+</resources>

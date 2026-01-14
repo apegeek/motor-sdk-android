@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 背景项 -->
+    <item android:id="@android:id/background">
+        <shape>
+            <solid android:color="#BFC8D6" />
+            <corners android:topRightRadius="23dp"
+                android:bottomRightRadius="23dp"/>
+        </shape>
+    </item>
+
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape>
+                <solid android:color="#b1bac9" />
+                <corners android:topRightRadius="23dp"
+                    android:bottomRightRadius="23dp"/>
+            </shape>
+        </clip>
+    </item>
+    <!-- 进度图 -->
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <solid android:color="#95a6c2" />
+                <corners android:topRightRadius="23dp"
+                    android:bottomRightRadius="23dp"/>
+            </shape>
+        </clip>
+    </item>
+</layer-list>

@@ -1,0 +1,4 @@
+<resources>
+    <string name="init" translatable="false">Init</string>
+    <string name="release" translatable="false">Release</string>
+</resources>

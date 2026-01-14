@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 背景项 -->
+    <item android:id="@android:id/background">
+        <shape>
+            <solid android:color="#3DFF5961" />
+        </shape>
+    </item>
+
+    <!-- 进度图 -->
+
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <solid android:color="#FF5961" />
+            </shape>
+        </clip>
+    </item>
+
+    <!--<item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape>
+                <solid android:color="#33FFFFFF" />
+                <corners android:radius="2dp" />
+            </shape>
+        </clip>
+    </item>-->
+</layer-list>

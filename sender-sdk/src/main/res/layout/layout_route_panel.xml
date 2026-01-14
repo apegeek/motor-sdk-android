@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.Group
+        android:id="@+id/layout_route_panel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        app:constraint_referenced_ids="cv_top_route_card,btn_start_navi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Top Route Card (Start/End Location) -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv_top_route_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="12dp"
+        android:visibility="gone"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Route Indicators (Dots) -->
+            <ImageView
+                android:id="@+id/iv_route_start_dot"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:src="@drawable/bg_circle_white"
+                android:background="@drawable/circle_blue"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_start_name"
+                app:layout_constraintBottom_toBottomOf="@id/tv_start_name"/>
+
+            <View
+                android:id="@+id/v_dash_line"
+                android:layout_width="2dp"
+                android:layout_height="0dp"
+                android:layout_marginVertical="4dp"
+                android:background="@drawable/dash_line_box_bg"
+                android:layerType="software"
+                app:layout_constraintStart_toStartOf="@id/iv_route_start_dot"
+                app:layout_constraintEnd_toEndOf="@id/iv_route_start_dot"
+                app:layout_constraintTop_toBottomOf="@id/iv_route_start_dot"
+                app:layout_constraintBottom_toTopOf="@id/iv_route_end_dot"/>
+
+            <ImageView
+                android:id="@+id/iv_route_end_dot"
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:src="@drawable/bg_circle_white"
+                android:background="@drawable/circle_green"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="@id/tv_end_name"
+                app:layout_constraintBottom_toBottomOf="@id/tv_end_name"/>
+
+            <!-- Locations -->
+            <TextView
+                android:id="@+id/tv_start_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:text="我的位置"
+                android:textColor="@color/sdk_theme_text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                app:layout_constraintStart_toEndOf="@id/iv_route_start_dot"
+                app:layout_constraintEnd_toStartOf="@id/btn_swap_route"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <!-- Waypoints Container -->
+            <LinearLayout
+                android:id="@+id/ll_waypoints_container"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@id/tv_start_name"
+                app:layout_constraintStart_toStartOf="@id/tv_start_name"
+                app:layout_constraintEnd_toEndOf="@id/tv_start_name"/>
+
+            <!-- Add Waypoint Button -->
+            <LinearLayout
+                android:id="@+id/btn_add_waypoint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                app:layout_constraintTop_toBottomOf="@id/ll_waypoints_container"
+                app:layout_constraintStart_toStartOf="@id/tv_start_name">
+
+                <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@drawable/ic_add_waypoint"/>
+                
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="添加途经点"
+                    android:textSize="12sp"
+                    android:textColor="#5486ED"
+                    android:layout_marginStart="4dp"/>
+            </LinearLayout>
+
+            <androidx.constraintlayout.widget.Barrier
+                android:id="@+id/barrier_waypoint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:barrierDirection="bottom"
+                app:constraint_referenced_ids="btn_add_waypoint,ll_waypoints_container"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="16dp"
+                app:layout_constraintTop_toBottomOf="@id/barrier_waypoint"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:id="@+id/tv_end_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:layout_marginTop="24dp"
+                android:text="上海中心大厦"
+                android:textColor="@color/sdk_theme_text_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:singleLine="true"
+                app:layout_constraintStart_toEndOf="@id/iv_route_end_dot"
+                app:layout_constraintEnd_toStartOf="@id/btn_swap_route"
+                app:layout_constraintTop_toBottomOf="@id/barrier_waypoint"/>
+
+            <!-- Swap Button -->
+            <ImageButton
+                android:id="@+id/btn_swap_route"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/ic_swap_vert"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Route Option Cards Container (Floating above bottom sheet) -->
+    <HorizontalScrollView
+        android:id="@+id/hsv_route_cards"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="12dp"
+        android:clipToPadding="false"
+        android:scrollbars="none"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@id/btn_start_navi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/ll_route_cards_container"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="12dp"
+            android:clipToPadding="false">
+
+            <!-- Option 1 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/route_option_0"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_route_option_selected"
+                android:padding="12dp"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/tv_route0_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="方案一"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <TextView
+                    android:id="@+id/tv_route0_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="25分"
+                    android:textColor="@color/sdk_theme_text_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route0_title"/>
+
+                <TextView
+                    android:id="@+id/tv_route0_tag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:background="@drawable/bg_tag_fastest"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:text="最快"
+                    android:textColor="#3B85EE"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route0_time"/>
+
+                <TextView
+                    android:id="@+id/tv_route0_distance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="--km"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_route0_tag"
+                    app:layout_constraintStart_toEndOf="@id/tv_route0_tag"
+                    app:layout_constraintTop_toTopOf="@id/tv_route0_tag" />
+
+                <ProgressBar
+                    android:id="@+id/pb_planning"
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_marginStart="8dp"
+                    android:indeterminateTint="#3B85EE"
+                    android:visibility="gone"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_route0_tag"
+                    app:layout_constraintStart_toEndOf="@id/tv_route0_distance"
+                    app:layout_constraintTop_toTopOf="@id/tv_route0_tag" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Option 2 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/route_option_1"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_route_option_normal"
+                android:padding="12dp"
+                android:elevation="2dp"
+                android:visibility="invisible">
+
+                <TextView
+                    android:id="@+id/tv_route1_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="方案二"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <TextView
+                    android:id="@+id/tv_route1_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="28分"
+                    android:textColor="@color/sdk_theme_text_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route1_title"/>
+
+                <TextView
+                    android:id="@+id/tv_route1_tag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:text="躲避拥堵"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route1_time"/>
+
+                <TextView
+                    android:id="@+id/tv_route1_distance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="--km"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_route1_tag"
+                    app:layout_constraintStart_toEndOf="@id/tv_route1_tag"
+                    app:layout_constraintTop_toTopOf="@id/tv_route1_tag" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <!-- Option 3 -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/route_option_2"
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="12dp"
+                android:background="@drawable/bg_route_option_normal"
+                android:padding="12dp"
+                android:elevation="2dp"
+                android:visibility="invisible">
+
+                <TextView
+                    android:id="@+id/tv_route2_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="方案三"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="12sp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <TextView
+                    android:id="@+id/tv_route2_time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="32分"
+                    android:textColor="@color/sdk_theme_text_primary"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route2_title"/>
+
+                <TextView
+                    android:id="@+id/tv_route2_tag"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:paddingHorizontal="8dp"
+                    android:paddingVertical="2dp"
+                    android:text="距离最短"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tv_route2_time"/>
+
+                <TextView
+                    android:id="@+id/tv_route2_distance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:text="--km"
+                    android:textColor="@color/sdk_theme_text_secondary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    app:layout_constraintBottom_toBottomOf="@id/tv_route2_tag"
+                    app:layout_constraintStart_toEndOf="@id/tv_route2_tag"
+                    app:layout_constraintTop_toTopOf="@id/tv_route2_tag" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <!-- Start Navigation Button -->
+    <Button
+        android:id="@+id/btn_start_navi"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginHorizontal="64dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="48dp"
+        android:drawablePadding="12dp"
+        android:elevation="4dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="0dp"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:background="@drawable/bg_btn_start_scan"
+        app:backgroundTint="#607AFB"
+        android:drawableStart="@drawable/ic_nav_start_arrow"
+        android:drawableTint="#FFFFFF"
+        android:gravity="center"
+        android:text="开始导航"
+        android:letterSpacing="0.1"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+</merge>

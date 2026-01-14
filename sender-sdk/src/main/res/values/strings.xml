@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Motor Sender SDK</string>
+    <string name="title_smart_connection">智慧互联</string>
+    <string name="action_log_upload">日志上传</string>
+    
+    <string name="card_lock_screen">锁屏节能</string>
+    <string name="card_screen_casting">手机投屏</string>
+    <string name="card_search_address">搜索地址</string>
+    <string name="card_permissions">权限设置</string>
+    
+    <string name="button_switch_device">切换设备</string>
+    <string name="tips_connection">温馨提示：保证wifi开关和位置开关开启状态，若关闭将导致断连</string>
+    
+    <string name="nav_motor">摩托</string>
+    <string name="nav_navigation">导航</string>
+    
+    <string name="search_location_hint">搜索地点</string>
+    <string name="location_permission_banner">未开启始终允许位置权限，实时位置更新不及时</string>
+    <string name="action_enable">去开启</string>
+    
+    <string name="status_connected">已连接</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="no_devices_found">未发现设备</string>
+    
+    <string name="connection_state_disconnected">未连接</string>
+    <string name="connection_state_ble_scanning">BLE 扫描中</string>
+    <string name="connection_state_ble_connected">BLE 已连接</string>
+    <string name="connection_state_wifi_connecting">Wi-Fi 连接中</string>
+    <string name="connection_state_wifi_connected">Wi-Fi 已连接</string>
+    <string name="connection_state_tcp_connecting">TCP 连接中</string>
+    <string name="connection_state_tcp_connected">已连接</string>
+    <string name="connection_state_streaming">投屏中</string>
+    <string name="mycar">我的车辆</string>
+    <string name="disconnect">未连接</string>
+    <string name="disconnect_bluetooth">连接蓝牙</string>
+    <string name="navi">导航</string>
+    <string name="title1">开启蓝牙</string>
+    <string name="title2">扫描车辆二维码进行连接</string>
+    <string name="title3">温馨提示：保证蓝牙、Wi-Fi和位置权限开启</string>
+    <string name="connected">连接成功</string>
+    <string name="title4">现在可以使用投屏功能了</string>
+
+    <string name="opt_title">防断连设置 (0/2)</string>
+    <string name="opt_desc">防止使用中异常终止</string>
+    <string name="opt_btn">2 项待优化</string>
+    
+    <string name="auto_connect_title">自动连接</string>
+    <string name="auto_connect_desc">按电源键屏幕亮起后连接车辆</string>
+    
+    <string name="card_send_address">发送地址到车</string>
+    <string name="switch_device">切换设备</string>
+</resources>

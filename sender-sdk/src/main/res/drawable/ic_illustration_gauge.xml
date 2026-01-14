@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+    <!-- Outer Ring -->
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M30,0C13.43,0 0,13.43 0,30s13.43,30 30,30s30,-13.43 30,-30S46.57,0 30,0z"/>
+    
+    <!-- Solid Ring (Dashed not supported on old API) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1"
+        android:pathData="M30,5C16.19,5 5,16.19 5,30s11.19,25 25,25s25,-11.19 25,-25S43.81,5 30,5z"/>
+    
+    <!-- Gauge Icon -->
+    <path
+        android:fillColor="#3949AB"
+        android:pathData="M30,15c-8.28,0 -15,6.72 -15,15c0,8.28 6.72,15 15,15s15,-6.72 15,-15C45,21.72 38.28,15 30,15z M30,42c-6.63,0 -12,-5.37 -12,-12c0,-6.63 5.37,-12 12,-12c6.63,0 12,5.37 12,12C42,36.63 36.63,42 30,42z M30,30l6,-6" />
+    <path
+        android:fillColor="#3949AB"
+        android:pathData="M30,30l8,-6" 
+        android:strokeColor="#3949AB"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"/>
+</vector>

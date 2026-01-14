@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Required by sender-sdk -->
+    <color name="surface">#FFFFFF</color>
+    <color name="page_background">#F5F5F5</color>
+    <color name="primary">#FF6200EE</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+</resources>

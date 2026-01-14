@@ -1,0 +1,1645 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr format="color|reference" name="backgroundColor"/>
+    <attr format="dimension" name="barPadding"/>
+    <attr format="dimension" name="barWidth"/>
+    <attr format="dimension" name="contentPadding"/>
+    <attr format="color|reference" name="hintCircleColor"/>
+    <attr format="dimension" name="hintCircleRadius"/>
+    <attr format="enum" name="hintShape">
+        <enum name="circle" value="0"/>
+        <enum name="rectangle" value="1"/>
+    </attr>
+    <attr format="color|reference" name="selectTextColor"/>
+    <attr format="dimension" name="selectTextSize"/>
+    <attr format="color|reference" name="strokeColor"/>
+    <attr format="color|reference" name="textColor"/>
+    <attr format="dimension" name="textSize"/>
+    <attr format="color|reference" name="waveColor"/>
+    <attr format="dimension" name="waveRadius"/>
+    <color name="black">#FF000000</color>
+    <color name="black33333">#333333</color>
+    <color name="black_66">#66000000</color>
+    <color name="black_99">#99000000</color>
+    <color name="black_blue_text">#3B5079</color>
+    <color name="black_text">#111111</color>
+    <color name="black_textcolor">#111111</color>
+    <color name="black_textsmall">#323540</color>
+    <color name="blacktext">#111111</color>
+    <color name="blue">#00aaff</color>
+    <color name="blue_black">#222C5E</color>
+    <color name="blue_speed_text">#0087f6</color>
+    <color name="blue_text">#006cff</color>
+    <color name="blue_text2">#F1F9FF</color>
+    <color name="bottomText">#7D8FA1</color>
+    <color name="bottomTint">#2E3B5D</color>
+    <color name="colorPrimary">#000000</color>
+    <color name="color_base_line">#E4E4E4</color>
+    <color name="color_title_line">#EEEEEE</color>
+    <color name="commonBlack">#000000</color>
+    <color name="commonBlack2">#111111</color>
+    <color name="commonBlue">#0087f6</color>
+    <color name="commonBlueP">#660087f6</color>
+    <color name="commonGray">#F3F3F3</color>
+    <color name="commonGreen">#4CA348</color>
+    <color name="commonWhite">#FFFFFF</color>
+    <color name="cursorcolor">#468aff</color>
+    <color name="edit_grey_line">#c9c9c9</color>
+    <color name="firstcommonGray">#F3F3F3</color>
+    <color name="firstcommonWhite">#FFFFFF</color>
+    <color name="gettedcheck">#82889C</color>
+    <color name="gettedcheck_textcolor">#8C909C</color>
+    <color name="gray">#a8a8a8</color>
+    <color name="gray33">#CC1019</color>
+    <color name="gray_bg_search">#f5f5f5</color>
+    <color name="gray_mainBg">#f3f3f3</color>
+    <color name="gray_search_txt">#dcdcdc</color>
+    <color name="gray_text">#99111111</color>
+    <color name="gray_text_disable">#bfbfbf</color>
+    <color name="gray_text_enable">#555555</color>
+    <color name="gray_text_mine">#b1b1b1</color>
+    <color name="graybg">#f3f3f3</color>
+    <color name="graygpstext">#a1666666</color>
+    <color name="grayline">#ededed</color>
+    <color name="graysearchtext">#9a9a9a</color>
+    <color name="graytext">#929292</color>
+    <color name="graytext2">#FF999EA1</color>
+    <color name="halfwhite">#80ffffff</color>
+    <color name="keyNumWhite">#80fefefe</color>
+    <color name="keyWhite">#fefefe</color>
+    <color name="keyboard_blue">#236295</color>
+    <color name="keyboard_blue_p">#80236295</color>
+    <color name="keyboard_green">#00C37B</color>
+    <color name="keyboard_green_p">#8000C37B</color>
+    <color name="lineBlack">#1e1e1e</color>
+    <color name="lineGray">#ededed</color>
+    <color name="localmusic">#F2F3F5</color>
+    <color name="login_h_xian">#3BE6EBEC</color>
+    <color name="login_hint">#AEB0B6</color>
+    <color name="login_xian">#C0C3C9</color>
+    <color name="logptextBlack">#505050</color>
+    <color name="mine_black">#202020</color>
+    <color name="mine_black2">#333333</color>
+    <color name="mine_gray">#b1b1b1</color>
+    <color name="mine_gray2">#A4A4A4</color>
+    <color name="mine_gray3">#61777777</color>
+    <color name="mine_gray4">#1Affffff</color>
+    <color name="mine_gray5">#F0F0F0</color>
+    <color name="mine_gray6">#BDBDBD</color>
+    <color name="mine_gray7">#ABABAB</color>
+    <color name="mine_gray8">#979797</color>
+    <color name="mine_gray_mainBg">#f3f3f3</color>
+    <color name="mine_white_ring">#80E2E6F1</color>
+    <color name="mylocationblack">#393939</color>
+    <color name="navi_blue_balck">#5778ff</color>
+    <color name="navi_blue_qian">#54ddff</color>
+    <color name="navi_hint">#68729a</color>
+    <color name="navi_list_textcolor">#c2caeb</color>
+    <color name="navi_main">#1a5fd8</color>
+    <color name="navi_text">#b1b1b1</color>
+    <color name="navigraynavigray">#ECF0F1</color>
+    <color name="navigraynavigray2">#80ECF0F1</color>
+    <color name="naviline">#E8E8E8</color>
+    <color name="navilineblue">#0099DC</color>
+    <color name="navisetting_line">#1b62e4</color>
+    <color name="navitextGray">#80ecf0f1</color>
+    <color name="navitextGrayBlack">#757575</color>
+    <color name="navitextGrayBlack2">#E1E1E1</color>
+    <color name="navitextgray">#b0b0b0</color>
+    <color name="nohistory">#c8c8c8</color>
+    <color name="noresultgray">#c8c8c8</color>
+    <color name="offlineBlue">#00aaff</color>
+    <color name="offline_noresult">#268cea</color>
+    <color name="offlinegray">#bdbdbd</color>
+    <color name="offlineline">#333b5e</color>
+    <color name="offlinetianchong">#21273d</color>
+    <color name="orange">#fe9702</color>
+    <color name="other_text">#C2CAEB</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="recorder_black_text">#FF2B3E61</color>
+    <color name="recorder_graytext2">#FF999EA1</color>
+    <color name="recorder_text_color">#498BFC</color>
+    <color name="recorder_text_color2">#999EA1</color>
+    <color name="red">#FD5151</color>
+    <color name="red_color">#ff0000</color>
+    <color name="redspeed">#F60006</color>
+    <color name="routechoose_bottom">#252525</color>
+    <color name="routechoose_bottom_text">#3c3c3c</color>
+    <color name="routechoose_bottom_text_info">#6A6A6A</color>
+    <color name="routechoose_graytext">#535353</color>
+    <color name="screen_default">#e9f7fd</color>
+    <color name="search_text">#5778FF</color>
+    <color name="shareBlue">#26AFFF</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="textGray">#929292</color>
+    <color name="textGray_login">#A4A4A4 </color>
+    <color name="text_black">#111111</color>
+    <color name="text_green">#08B126</color>
+    <color name="text_grey">#494949</color>
+    <color name="text_qq">#3871C8</color>
+    <color name="text_red">#EF3B50</color>
+    <color name="text_wechat">#787878</color>
+    <color name="textblack">#111111</color>
+    <color name="texthint">#aeaeae</color>
+    <color name="translateblacktext3">#757575</color>
+    <color name="transparent">#00000000</color>
+    <color name="transport">#00000000</color>
+    <color name="tv_player_progress_bg">#16375D</color>
+    <color name="tv_player_progress_color">#26B1FF</color>
+    <color name="unConnectedBaseBlue">#0367ff</color>
+    <color name="uwhite">#A5A5A5</color>
+    <color name="versiontextGray">#acacac</color>
+    <color name="weixinlogin">#999999</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="whitebg">#F3F5F8</color>
+    <color name="whitepress">#F3F3F3</color>
+    <color name="whitepressbg">#EEEEEE</color>
+    <color name="wx_location">#26ACFF</color>
+    <color name="xieyi_textcolor">#777777</color>
+    <color name="yanzhengma">#767981</color>
+    <color name="yellowtext">#d97701</color>
+    <dimen name="badge_corner_radius">13dp</dimen>
+    <dimen name="badge_height_padding">1dp</dimen>
+    <dimen name="badge_text_size">12sp</dimen>
+    <dimen name="badge_top_margin">2dp</dimen>
+    <dimen name="badge_width_padding">4dp</dimen>
+    <dimen name="base_dpi">390dp</dimen>
+    <dimen name="big_size_15">15sp</dimen>
+    <dimen name="big_size_16">16sp</dimen>
+    <dimen name="big_size_17">17sp</dimen>
+    <dimen name="big_size_18">18sp</dimen>
+    <dimen name="big_size_20">20sp</dimen>
+    <dimen name="big_size_22">22sp</dimen>
+    <dimen name="big_size_23">23sp</dimen>
+    <dimen name="big_size_24">24sp</dimen>
+    <dimen name="big_size_28">28sp</dimen>
+    <dimen name="big_size_30">30sp</dimen>
+    <dimen name="bottom_navigation_elevation">3dp</dimen>
+    <dimen name="bottom_navigation_height">48dp</dimen>
+    <dimen name="bottom_navigation_padded_height">64dp</dimen>
+    <dimen name="bottom_navigation_top_margin_correction">-8dp</dimen>
+    <dimen name="fixed_height">56dp</dimen>
+    <dimen name="fixed_height_bottom_padding">2dp</dimen>
+    <dimen name="fixed_height_top_padding_active">0dp
+    </dimen>
+    <dimen name="fixed_height_top_padding_inactive">2dp
+    </dimen>
+    <dimen name="fixed_icon_badge_grid_height">36dp
+    </dimen>
+    <dimen name="fixed_icon_badge_grid_width">48dp  </dimen>
+    <dimen name="fixed_icon_grid">24dp</dimen>
+    <dimen name="fixed_label_active">12sp</dimen>
+    <item format="float" name="fixed_label_active_to_inactive_ratio" type="dimen">0.857</item>
+    <dimen name="fixed_label_inactive">12sp</dimen>
+    <dimen name="fixed_max_width">168dp</dimen>
+    <dimen name="fixed_min_width">120dp</dimen>
+    <dimen name="fixed_min_width_small_views">104dp</dimen>
+    <dimen name="fixed_no_title_icon_container_height">42dp</dimen>
+    <dimen name="fixed_no_title_icon_container_width">56dp</dimen>
+    <dimen name="fixed_no_title_icon_height">32dp</dimen>
+    <dimen name="fixed_no_title_icon_width">32dp</dimen>
+    <dimen name="fixed_width_padding">12dp</dimen>
+    <dimen name="font_size_small">10sp</dimen>
+    <dimen name="item_margin_left">18px</dimen>
+    <dimen name="middle_size_16">16sp</dimen>
+    <dimen name="middle_size_17">17sp</dimen>
+    <dimen name="mine_margin_left">0px</dimen>
+    <dimen name="mine_margin_top">35px</dimen>
+    <dimen name="px10">10px</dimen>
+    <dimen name="px12">12px</dimen>
+    <dimen name="px136">136px</dimen>
+    <dimen name="px14">14px</dimen>
+    <dimen name="px15">15px</dimen>
+    <dimen name="px16">16px</dimen>
+    <dimen name="px18">44px</dimen>
+    <dimen name="px19">19px</dimen>
+    <dimen name="px20">24px</dimen>
+    <dimen name="px22">26px</dimen>
+    <dimen name="px220">220px</dimen>
+    <dimen name="px24">24px</dimen>
+    <dimen name="px25">25px</dimen>
+    <dimen name="px26">26px</dimen>
+    <dimen name="px274">304px</dimen>
+    <dimen name="px28">28px</dimen>
+    <dimen name="px30">30px</dimen>
+    <dimen name="px32">38px</dimen>
+    <dimen name="px34">34px</dimen>
+    <dimen name="px36">36px</dimen>
+    <dimen name="px40">40px</dimen>
+    <dimen name="px42">42px</dimen>
+    <dimen name="px449">512px</dimen>
+    <dimen name="px48">48px</dimen>
+    <dimen name="px55">62px</dimen>
+    <dimen name="px61">61px</dimen>
+    <dimen name="px72">72px</dimen>
+    <dimen name="px8">8px</dimen>
+    <dimen name="px80">80px</dimen>
+    <dimen name="px9">9px</dimen>
+    <dimen name="px_0">0.00dp</dimen>
+    <dimen name="px_1">1.04dp</dimen>
+    <dimen name="px_10">10.40dp</dimen>
+    <dimen name="px_100">104.00dp</dimen>
+    <dimen name="px_101">105.04dp</dimen>
+    <dimen name="px_102">106.08dp</dimen>
+    <dimen name="px_103">107.12dp</dimen>
+    <dimen name="px_104">108.16dp</dimen>
+    <dimen name="px_105">109.20dp</dimen>
+    <dimen name="px_106">110.24dp</dimen>
+    <dimen name="px_107">111.28dp</dimen>
+    <dimen name="px_108">112.32dp</dimen>
+    <dimen name="px_109">113.36dp</dimen>
+    <dimen name="px_11">11.44dp</dimen>
+    <dimen name="px_110">114.40dp</dimen>
+    <dimen name="px_111">115.44dp</dimen>
+    <dimen name="px_112">116.48dp</dimen>
+    <dimen name="px_113">117.52dp</dimen>
+    <dimen name="px_114">118.56dp</dimen>
+    <dimen name="px_115">119.60dp</dimen>
+    <dimen name="px_116">120.64dp</dimen>
+    <dimen name="px_117">121.68dp</dimen>
+    <dimen name="px_118">122.72dp</dimen>
+    <dimen name="px_119">123.76dp</dimen>
+    <dimen name="px_12">12.48dp</dimen>
+    <dimen name="px_120">124.80dp</dimen>
+    <dimen name="px_121">125.84dp</dimen>
+    <dimen name="px_122">126.88dp</dimen>
+    <dimen name="px_123">127.92dp</dimen>
+    <dimen name="px_124">128.96dp</dimen>
+    <dimen name="px_125">130.00dp</dimen>
+    <dimen name="px_126">131.04dp</dimen>
+    <dimen name="px_127">132.08dp</dimen>
+    <dimen name="px_128">133.12dp</dimen>
+    <dimen name="px_129">134.16dp</dimen>
+    <dimen name="px_13">13.52dp</dimen>
+    <dimen name="px_130">135.20dp</dimen>
+    <dimen name="px_131">136.24dp</dimen>
+    <dimen name="px_132">137.28dp</dimen>
+    <dimen name="px_133">138.32dp</dimen>
+    <dimen name="px_134">139.36dp</dimen>
+    <dimen name="px_135">140.40dp</dimen>
+    <dimen name="px_136">141.44dp</dimen>
+    <dimen name="px_137">142.48dp</dimen>
+    <dimen name="px_138">143.52dp</dimen>
+    <dimen name="px_139">144.56dp</dimen>
+    <dimen name="px_14">14.56dp</dimen>
+    <dimen name="px_140">145.60dp</dimen>
+    <dimen name="px_141">146.64dp</dimen>
+    <dimen name="px_142">147.68dp</dimen>
+    <dimen name="px_143">148.72dp</dimen>
+    <dimen name="px_144">149.76dp</dimen>
+    <dimen name="px_145">150.80dp</dimen>
+    <dimen name="px_146">151.84dp</dimen>
+    <dimen name="px_147">152.88dp</dimen>
+    <dimen name="px_148">153.92dp</dimen>
+    <dimen name="px_149">154.96dp</dimen>
+    <dimen name="px_15">15.60dp</dimen>
+    <dimen name="px_150">156.00dp</dimen>
+    <dimen name="px_151">157.04dp</dimen>
+    <dimen name="px_152">158.08dp</dimen>
+    <dimen name="px_153">159.12dp</dimen>
+    <dimen name="px_154">160.16dp</dimen>
+    <dimen name="px_155">161.20dp</dimen>
+    <dimen name="px_156">162.24dp</dimen>
+    <dimen name="px_157">163.28dp</dimen>
+    <dimen name="px_158">164.32dp</dimen>
+    <dimen name="px_159">165.36dp</dimen>
+    <dimen name="px_16">16.64dp</dimen>
+    <dimen name="px_160">166.40dp</dimen>
+    <dimen name="px_161">167.44dp</dimen>
+    <dimen name="px_162">168.48dp</dimen>
+    <dimen name="px_163">169.52dp</dimen>
+    <dimen name="px_164">170.56dp</dimen>
+    <dimen name="px_165">171.60dp</dimen>
+    <dimen name="px_166">172.64dp</dimen>
+    <dimen name="px_167">173.68dp</dimen>
+    <dimen name="px_168">174.72dp</dimen>
+    <dimen name="px_169">175.76dp</dimen>
+    <dimen name="px_17">17.68dp</dimen>
+    <dimen name="px_170">176.80dp</dimen>
+    <dimen name="px_171">177.84dp</dimen>
+    <dimen name="px_172">178.88dp</dimen>
+    <dimen name="px_173">179.92dp</dimen>
+    <dimen name="px_174">180.96dp</dimen>
+    <dimen name="px_175">182.00dp</dimen>
+    <dimen name="px_176">183.04dp</dimen>
+    <dimen name="px_177">184.08dp</dimen>
+    <dimen name="px_178">185.12dp</dimen>
+    <dimen name="px_179">186.16dp</dimen>
+    <dimen name="px_18">18.72dp</dimen>
+    <dimen name="px_180">187.20dp</dimen>
+    <dimen name="px_181">188.24dp</dimen>
+    <dimen name="px_182">189.28dp</dimen>
+    <dimen name="px_183">190.32dp</dimen>
+    <dimen name="px_184">191.36dp</dimen>
+    <dimen name="px_185">192.40dp</dimen>
+    <dimen name="px_186">193.44dp</dimen>
+    <dimen name="px_187">194.48dp</dimen>
+    <dimen name="px_188">195.52dp</dimen>
+    <dimen name="px_189">196.56dp</dimen>
+    <dimen name="px_19">19.76dp</dimen>
+    <dimen name="px_190">197.60dp</dimen>
+    <dimen name="px_191">198.64dp</dimen>
+    <dimen name="px_192">199.68dp</dimen>
+    <dimen name="px_193">200.72dp</dimen>
+    <dimen name="px_194">201.76dp</dimen>
+    <dimen name="px_195">202.80dp</dimen>
+    <dimen name="px_196">203.84dp</dimen>
+    <dimen name="px_197">204.88dp</dimen>
+    <dimen name="px_198">205.92dp</dimen>
+    <dimen name="px_199">206.96dp</dimen>
+    <dimen name="px_2">2.08dp</dimen>
+    <dimen name="px_20">20.80dp</dimen>
+    <dimen name="px_200">208.00dp</dimen>
+    <dimen name="px_201">209.04dp</dimen>
+    <dimen name="px_202">210.08dp</dimen>
+    <dimen name="px_203">211.12dp</dimen>
+    <dimen name="px_204">212.16dp</dimen>
+    <dimen name="px_205">213.20dp</dimen>
+    <dimen name="px_206">214.24dp</dimen>
+    <dimen name="px_207">215.28dp</dimen>
+    <dimen name="px_208">216.32dp</dimen>
+    <dimen name="px_209">217.36dp</dimen>
+    <dimen name="px_21">21.84dp</dimen>
+    <dimen name="px_210">218.40dp</dimen>
+    <dimen name="px_211">219.44dp</dimen>
+    <dimen name="px_212">220.48dp</dimen>
+    <dimen name="px_213">221.52dp</dimen>
+    <dimen name="px_214">222.56dp</dimen>
+    <dimen name="px_215">223.60dp</dimen>
+    <dimen name="px_216">224.64dp</dimen>
+    <dimen name="px_217">225.68dp</dimen>
+    <dimen name="px_218">226.72dp</dimen>
+    <dimen name="px_219">227.76dp</dimen>
+    <dimen name="px_22">22.88dp</dimen>
+    <dimen name="px_220">228.80dp</dimen>
+    <dimen name="px_221">229.84dp</dimen>
+    <dimen name="px_222">230.88dp</dimen>
+    <dimen name="px_223">231.92dp</dimen>
+    <dimen name="px_224">232.96dp</dimen>
+    <dimen name="px_225">234.00dp</dimen>
+    <dimen name="px_226">235.04dp</dimen>
+    <dimen name="px_227">236.08dp</dimen>
+    <dimen name="px_228">237.12dp</dimen>
+    <dimen name="px_229">238.16dp</dimen>
+    <dimen name="px_23">23.92dp</dimen>
+    <dimen name="px_230">239.20dp</dimen>
+    <dimen name="px_231">240.24dp</dimen>
+    <dimen name="px_232">241.28dp</dimen>
+    <dimen name="px_233">242.32dp</dimen>
+    <dimen name="px_234">243.36dp</dimen>
+    <dimen name="px_235">244.40dp</dimen>
+    <dimen name="px_236">245.44dp</dimen>
+    <dimen name="px_237">246.48dp</dimen>
+    <dimen name="px_238">247.52dp</dimen>
+    <dimen name="px_239">248.56dp</dimen>
+    <dimen name="px_24">24.96dp</dimen>
+    <dimen name="px_240">249.60dp</dimen>
+    <dimen name="px_241">250.64dp</dimen>
+    <dimen name="px_242">251.68dp</dimen>
+    <dimen name="px_243">252.72dp</dimen>
+    <dimen name="px_244">253.76dp</dimen>
+    <dimen name="px_245">254.80dp</dimen>
+    <dimen name="px_246">255.84dp</dimen>
+    <dimen name="px_247">256.88dp</dimen>
+    <dimen name="px_248">257.92dp</dimen>
+    <dimen name="px_249">258.96dp</dimen>
+    <dimen name="px_25">26.00dp</dimen>
+    <dimen name="px_250">260.00dp</dimen>
+    <dimen name="px_251">261.04dp</dimen>
+    <dimen name="px_252">262.08dp</dimen>
+    <dimen name="px_253">263.12dp</dimen>
+    <dimen name="px_254">264.16dp</dimen>
+    <dimen name="px_255">265.20dp</dimen>
+    <dimen name="px_256">266.24dp</dimen>
+    <dimen name="px_257">267.28dp</dimen>
+    <dimen name="px_258">268.32dp</dimen>
+    <dimen name="px_259">269.36dp</dimen>
+    <dimen name="px_26">27.04dp</dimen>
+    <dimen name="px_260">270.40dp</dimen>
+    <dimen name="px_261">271.44dp</dimen>
+    <dimen name="px_262">272.48dp</dimen>
+    <dimen name="px_263">273.52dp</dimen>
+    <dimen name="px_264">274.56dp</dimen>
+    <dimen name="px_265">275.60dp</dimen>
+    <dimen name="px_266">276.64dp</dimen>
+    <dimen name="px_267">277.68dp</dimen>
+    <dimen name="px_268">278.72dp</dimen>
+    <dimen name="px_269">279.76dp</dimen>
+    <dimen name="px_27">28.08dp</dimen>
+    <dimen name="px_270">280.80dp</dimen>
+    <dimen name="px_271">281.84dp</dimen>
+    <dimen name="px_272">282.88dp</dimen>
+    <dimen name="px_273">283.92dp</dimen>
+    <dimen name="px_274">284.96dp</dimen>
+    <dimen name="px_275">286.00dp</dimen>
+    <dimen name="px_276">287.04dp</dimen>
+    <dimen name="px_277">288.08dp</dimen>
+    <dimen name="px_278">289.12dp</dimen>
+    <dimen name="px_279">290.16dp</dimen>
+    <dimen name="px_28">29.12dp</dimen>
+    <dimen name="px_280">291.20dp</dimen>
+    <dimen name="px_281">292.24dp</dimen>
+    <dimen name="px_282">293.28dp</dimen>
+    <dimen name="px_283">294.32dp</dimen>
+    <dimen name="px_284">295.36dp</dimen>
+    <dimen name="px_285">296.40dp</dimen>
+    <dimen name="px_286">297.44dp</dimen>
+    <dimen name="px_287">298.48dp</dimen>
+    <dimen name="px_288">299.52dp</dimen>
+    <dimen name="px_289">300.56dp</dimen>
+    <dimen name="px_29">30.16dp</dimen>
+    <dimen name="px_290">301.60dp</dimen>
+    <dimen name="px_291">302.64dp</dimen>
+    <dimen name="px_292">303.68dp</dimen>
+    <dimen name="px_293">304.72dp</dimen>
+    <dimen name="px_294">305.76dp</dimen>
+    <dimen name="px_295">306.80dp</dimen>
+    <dimen name="px_296">307.84dp</dimen>
+    <dimen name="px_297">308.88dp</dimen>
+    <dimen name="px_298">309.92dp</dimen>
+    <dimen name="px_299">310.96dp</dimen>
+    <dimen name="px_3">3.12dp</dimen>
+    <dimen name="px_30">31.20dp</dimen>
+    <dimen name="px_300">312.00dp</dimen>
+    <dimen name="px_301">313.04dp</dimen>
+    <dimen name="px_302">314.08dp</dimen>
+    <dimen name="px_303">315.12dp</dimen>
+    <dimen name="px_304">316.16dp</dimen>
+    <dimen name="px_305">317.20dp</dimen>
+    <dimen name="px_306">318.24dp</dimen>
+    <dimen name="px_307">319.28dp</dimen>
+    <dimen name="px_308">320.32dp</dimen>
+    <dimen name="px_309">321.36dp</dimen>
+    <dimen name="px_31">32.24dp</dimen>
+    <dimen name="px_310">322.40dp</dimen>
+    <dimen name="px_311">323.44dp</dimen>
+    <dimen name="px_312">324.48dp</dimen>
+    <dimen name="px_313">325.52dp</dimen>
+    <dimen name="px_314">326.56dp</dimen>
+    <dimen name="px_315">327.60dp</dimen>
+    <dimen name="px_316">328.64dp</dimen>
+    <dimen name="px_317">329.68dp</dimen>
+    <dimen name="px_318">330.72dp</dimen>
+    <dimen name="px_319">331.76dp</dimen>
+    <dimen name="px_32">33.28dp</dimen>
+    <dimen name="px_320">332.80dp</dimen>
+    <dimen name="px_321">333.84dp</dimen>
+    <dimen name="px_322">334.88dp</dimen>
+    <dimen name="px_323">335.92dp</dimen>
+    <dimen name="px_324">336.96dp</dimen>
+    <dimen name="px_325">338.00dp</dimen>
+    <dimen name="px_326">339.04dp</dimen>
+    <dimen name="px_327">340.08dp</dimen>
+    <dimen name="px_328">341.12dp</dimen>
+    <dimen name="px_329">342.16dp</dimen>
+    <dimen name="px_33">34.32dp</dimen>
+    <dimen name="px_330">343.20dp</dimen>
+    <dimen name="px_331">344.24dp</dimen>
+    <dimen name="px_332">345.28dp</dimen>
+    <dimen name="px_333">346.32dp</dimen>
+    <dimen name="px_334">347.36dp</dimen>
+    <dimen name="px_335">348.40dp</dimen>
+    <dimen name="px_336">349.44dp</dimen>
+    <dimen name="px_337">350.48dp</dimen>
+    <dimen name="px_338">351.52dp</dimen>
+    <dimen name="px_339">352.56dp</dimen>
+    <dimen name="px_34">35.36dp</dimen>
+    <dimen name="px_340">353.60dp</dimen>
+    <dimen name="px_341">354.64dp</dimen>
+    <dimen name="px_342">355.68dp</dimen>
+    <dimen name="px_343">356.72dp</dimen>
+    <dimen name="px_344">357.76dp</dimen>
+    <dimen name="px_345">358.80dp</dimen>
+    <dimen name="px_346">359.84dp</dimen>
+    <dimen name="px_347">360.88dp</dimen>
+    <dimen name="px_348">361.92dp</dimen>
+    <dimen name="px_349">362.96dp</dimen>
+    <dimen name="px_35">36.40dp</dimen>
+    <dimen name="px_350">364.00dp</dimen>
+    <dimen name="px_351">365.04dp</dimen>
+    <dimen name="px_352">366.08dp</dimen>
+    <dimen name="px_353">367.12dp</dimen>
+    <dimen name="px_354">368.16dp</dimen>
+    <dimen name="px_355">369.20dp</dimen>
+    <dimen name="px_356">370.24dp</dimen>
+    <dimen name="px_357">371.28dp</dimen>
+    <dimen name="px_358">372.32dp</dimen>
+    <dimen name="px_359">373.36dp</dimen>
+    <dimen name="px_36">37.44dp</dimen>
+    <dimen name="px_360">374.40dp</dimen>
+    <dimen name="px_361">375.44dp</dimen>
+    <dimen name="px_362">376.48dp</dimen>
+    <dimen name="px_363">377.52dp</dimen>
+    <dimen name="px_364">378.56dp</dimen>
+    <dimen name="px_365">379.60dp</dimen>
+    <dimen name="px_366">380.64dp</dimen>
+    <dimen name="px_367">381.68dp</dimen>
+    <dimen name="px_368">382.72dp</dimen>
+    <dimen name="px_369">383.76dp</dimen>
+    <dimen name="px_37">38.48dp</dimen>
+    <dimen name="px_370">384.80dp</dimen>
+    <dimen name="px_371">385.84dp</dimen>
+    <dimen name="px_372">386.88dp</dimen>
+    <dimen name="px_373">387.92dp</dimen>
+    <dimen name="px_374">388.96dp</dimen>
+    <dimen name="px_375">390.00dp</dimen>
+    <dimen name="px_376">391.04dp</dimen>
+    <dimen name="px_377">392.08dp</dimen>
+    <dimen name="px_378">393.12dp</dimen>
+    <dimen name="px_379">394.16dp</dimen>
+    <dimen name="px_38">39.52dp</dimen>
+    <dimen name="px_380">395.20dp</dimen>
+    <dimen name="px_381">396.24dp</dimen>
+    <dimen name="px_382">397.28dp</dimen>
+    <dimen name="px_383">398.32dp</dimen>
+    <dimen name="px_384">399.36dp</dimen>
+    <dimen name="px_385">400.40dp</dimen>
+    <dimen name="px_386">401.44dp</dimen>
+    <dimen name="px_387">402.48dp</dimen>
+    <dimen name="px_388">403.52dp</dimen>
+    <dimen name="px_389">404.56dp</dimen>
+    <dimen name="px_39">40.56dp</dimen>
+    <dimen name="px_390">405.60dp</dimen>
+    <dimen name="px_391">406.64dp</dimen>
+    <dimen name="px_392">407.68dp</dimen>
+    <dimen name="px_393">408.72dp</dimen>
+    <dimen name="px_394">409.76dp</dimen>
+    <dimen name="px_395">410.80dp</dimen>
+    <dimen name="px_396">411.84dp</dimen>
+    <dimen name="px_397">412.88dp</dimen>
+    <dimen name="px_398">413.92dp</dimen>
+    <dimen name="px_399">414.96dp</dimen>
+    <dimen name="px_4">4.16dp</dimen>
+    <dimen name="px_40">41.60dp</dimen>
+    <dimen name="px_400">416.00dp</dimen>
+    <dimen name="px_401">417.04dp</dimen>
+    <dimen name="px_402">418.08dp</dimen>
+    <dimen name="px_403">419.12dp</dimen>
+    <dimen name="px_404">420.16dp</dimen>
+    <dimen name="px_405">421.20dp</dimen>
+    <dimen name="px_406">422.24dp</dimen>
+    <dimen name="px_407">423.28dp</dimen>
+    <dimen name="px_408">424.32dp</dimen>
+    <dimen name="px_409">425.36dp</dimen>
+    <dimen name="px_41">42.64dp</dimen>
+    <dimen name="px_410">426.40dp</dimen>
+    <dimen name="px_411">427.44dp</dimen>
+    <dimen name="px_412">428.48dp</dimen>
+    <dimen name="px_413">429.52dp</dimen>
+    <dimen name="px_414">430.56dp</dimen>
+    <dimen name="px_415">431.60dp</dimen>
+    <dimen name="px_416">432.64dp</dimen>
+    <dimen name="px_417">433.68dp</dimen>
+    <dimen name="px_418">434.72dp</dimen>
+    <dimen name="px_419">435.76dp</dimen>
+    <dimen name="px_42">43.68dp</dimen>
+    <dimen name="px_420">436.80dp</dimen>
+    <dimen name="px_421">437.84dp</dimen>
+    <dimen name="px_422">438.88dp</dimen>
+    <dimen name="px_423">439.92dp</dimen>
+    <dimen name="px_424">440.96dp</dimen>
+    <dimen name="px_425">442.00dp</dimen>
+    <dimen name="px_426">443.04dp</dimen>
+    <dimen name="px_427">444.08dp</dimen>
+    <dimen name="px_428">445.12dp</dimen>
+    <dimen name="px_429">446.16dp</dimen>
+    <dimen name="px_43">44.72dp</dimen>
+    <dimen name="px_430">447.20dp</dimen>
+    <dimen name="px_431">448.24dp</dimen>
+    <dimen name="px_432">449.28dp</dimen>
+    <dimen name="px_433">450.32dp</dimen>
+    <dimen name="px_434">451.36dp</dimen>
+    <dimen name="px_435">452.40dp</dimen>
+    <dimen name="px_436">453.44dp</dimen>
+    <dimen name="px_437">454.48dp</dimen>
+    <dimen name="px_438">455.52dp</dimen>
+    <dimen name="px_439">456.56dp</dimen>
+    <dimen name="px_44">45.76dp</dimen>
+    <dimen name="px_440">457.60dp</dimen>
+    <dimen name="px_441">458.64dp</dimen>
+    <dimen name="px_442">459.68dp</dimen>
+    <dimen name="px_443">460.72dp</dimen>
+    <dimen name="px_444">461.76dp</dimen>
+    <dimen name="px_445">462.80dp</dimen>
+    <dimen name="px_446">463.84dp</dimen>
+    <dimen name="px_447">464.88dp</dimen>
+    <dimen name="px_448">465.92dp</dimen>
+    <dimen name="px_449">466.96dp</dimen>
+    <dimen name="px_45">46.80dp</dimen>
+    <dimen name="px_450">468.00dp</dimen>
+    <dimen name="px_451">469.04dp</dimen>
+    <dimen name="px_452">470.08dp</dimen>
+    <dimen name="px_453">471.12dp</dimen>
+    <dimen name="px_454">472.16dp</dimen>
+    <dimen name="px_455">473.20dp</dimen>
+    <dimen name="px_456">474.24dp</dimen>
+    <dimen name="px_457">475.28dp</dimen>
+    <dimen name="px_458">476.32dp</dimen>
+    <dimen name="px_459">477.36dp</dimen>
+    <dimen name="px_46">47.84dp</dimen>
+    <dimen name="px_460">478.40dp</dimen>
+    <dimen name="px_461">479.44dp</dimen>
+    <dimen name="px_462">480.48dp</dimen>
+    <dimen name="px_463">481.52dp</dimen>
+    <dimen name="px_464">482.56dp</dimen>
+    <dimen name="px_465">483.60dp</dimen>
+    <dimen name="px_466">484.64dp</dimen>
+    <dimen name="px_467">485.68dp</dimen>
+    <dimen name="px_468">486.72dp</dimen>
+    <dimen name="px_469">487.76dp</dimen>
+    <dimen name="px_47">48.88dp</dimen>
+    <dimen name="px_470">488.80dp</dimen>
+    <dimen name="px_471">489.84dp</dimen>
+    <dimen name="px_472">490.88dp</dimen>
+    <dimen name="px_473">491.92dp</dimen>
+    <dimen name="px_474">492.96dp</dimen>
+    <dimen name="px_475">494.00dp</dimen>
+    <dimen name="px_476">495.04dp</dimen>
+    <dimen name="px_477">496.08dp</dimen>
+    <dimen name="px_478">497.12dp</dimen>
+    <dimen name="px_479">498.16dp</dimen>
+    <dimen name="px_48">49.92dp</dimen>
+    <dimen name="px_480">499.20dp</dimen>
+    <dimen name="px_481">500.24dp</dimen>
+    <dimen name="px_482">501.28dp</dimen>
+    <dimen name="px_483">502.32dp</dimen>
+    <dimen name="px_484">503.36dp</dimen>
+    <dimen name="px_485">504.40dp</dimen>
+    <dimen name="px_486">505.44dp</dimen>
+    <dimen name="px_487">506.48dp</dimen>
+    <dimen name="px_488">507.52dp</dimen>
+    <dimen name="px_489">508.56dp</dimen>
+    <dimen name="px_49">50.96dp</dimen>
+    <dimen name="px_490">509.60dp</dimen>
+    <dimen name="px_491">510.64dp</dimen>
+    <dimen name="px_492">511.68dp</dimen>
+    <dimen name="px_493">512.72dp</dimen>
+    <dimen name="px_494">513.76dp</dimen>
+    <dimen name="px_495">514.80dp</dimen>
+    <dimen name="px_496">515.84dp</dimen>
+    <dimen name="px_497">516.88dp</dimen>
+    <dimen name="px_498">517.92dp</dimen>
+    <dimen name="px_499">518.96dp</dimen>
+    <dimen name="px_5">5.20dp</dimen>
+    <dimen name="px_50">52.00dp</dimen>
+    <dimen name="px_500">520.00dp</dimen>
+    <dimen name="px_501">521.04dp</dimen>
+    <dimen name="px_502">522.08dp</dimen>
+    <dimen name="px_503">523.12dp</dimen>
+    <dimen name="px_504">524.16dp</dimen>
+    <dimen name="px_505">525.20dp</dimen>
+    <dimen name="px_506">526.24dp</dimen>
+    <dimen name="px_507">527.28dp</dimen>
+    <dimen name="px_508">528.32dp</dimen>
+    <dimen name="px_509">529.36dp</dimen>
+    <dimen name="px_51">53.04dp</dimen>
+    <dimen name="px_510">530.40dp</dimen>
+    <dimen name="px_511">531.44dp</dimen>
+    <dimen name="px_512">532.48dp</dimen>
+    <dimen name="px_513">533.52dp</dimen>
+    <dimen name="px_514">534.56dp</dimen>
+    <dimen name="px_515">535.60dp</dimen>
+    <dimen name="px_516">536.64dp</dimen>
+    <dimen name="px_517">537.68dp</dimen>
+    <dimen name="px_518">538.72dp</dimen>
+    <dimen name="px_519">539.76dp</dimen>
+    <dimen name="px_52">54.08dp</dimen>
+    <dimen name="px_520">540.80dp</dimen>
+    <dimen name="px_521">541.84dp</dimen>
+    <dimen name="px_522">542.88dp</dimen>
+    <dimen name="px_523">543.92dp</dimen>
+    <dimen name="px_524">544.96dp</dimen>
+    <dimen name="px_525">546.00dp</dimen>
+    <dimen name="px_526">547.04dp</dimen>
+    <dimen name="px_527">548.08dp</dimen>
+    <dimen name="px_528">549.12dp</dimen>
+    <dimen name="px_529">550.16dp</dimen>
+    <dimen name="px_53">55.12dp</dimen>
+    <dimen name="px_530">551.20dp</dimen>
+    <dimen name="px_531">552.24dp</dimen>
+    <dimen name="px_532">553.28dp</dimen>
+    <dimen name="px_533">554.32dp</dimen>
+    <dimen name="px_534">555.36dp</dimen>
+    <dimen name="px_535">556.40dp</dimen>
+    <dimen name="px_536">557.44dp</dimen>
+    <dimen name="px_537">558.48dp</dimen>
+    <dimen name="px_538">559.52dp</dimen>
+    <dimen name="px_539">560.56dp</dimen>
+    <dimen name="px_54">56.16dp</dimen>
+    <dimen name="px_540">561.60dp</dimen>
+    <dimen name="px_541">562.64dp</dimen>
+    <dimen name="px_542">563.68dp</dimen>
+    <dimen name="px_543">564.72dp</dimen>
+    <dimen name="px_544">565.76dp</dimen>
+    <dimen name="px_545">566.80dp</dimen>
+    <dimen name="px_546">567.84dp</dimen>
+    <dimen name="px_547">568.88dp</dimen>
+    <dimen name="px_548">569.92dp</dimen>
+    <dimen name="px_549">570.96dp</dimen>
+    <dimen name="px_55">57.20dp</dimen>
+    <dimen name="px_550">572.00dp</dimen>
+    <dimen name="px_551">573.04dp</dimen>
+    <dimen name="px_552">574.08dp</dimen>
+    <dimen name="px_553">575.12dp</dimen>
+    <dimen name="px_554">576.16dp</dimen>
+    <dimen name="px_555">577.20dp</dimen>
+    <dimen name="px_556">578.24dp</dimen>
+    <dimen name="px_557">579.28dp</dimen>
+    <dimen name="px_558">580.32dp</dimen>
+    <dimen name="px_559">581.36dp</dimen>
+    <dimen name="px_56">58.24dp</dimen>
+    <dimen name="px_560">582.40dp</dimen>
+    <dimen name="px_561">583.44dp</dimen>
+    <dimen name="px_562">584.48dp</dimen>
+    <dimen name="px_563">585.52dp</dimen>
+    <dimen name="px_564">586.56dp</dimen>
+    <dimen name="px_565">587.60dp</dimen>
+    <dimen name="px_566">588.64dp</dimen>
+    <dimen name="px_567">589.68dp</dimen>
+    <dimen name="px_568">590.72dp</dimen>
+    <dimen name="px_569">591.76dp</dimen>
+    <dimen name="px_57">59.28dp</dimen>
+    <dimen name="px_570">592.80dp</dimen>
+    <dimen name="px_571">593.84dp</dimen>
+    <dimen name="px_572">594.88dp</dimen>
+    <dimen name="px_573">595.92dp</dimen>
+    <dimen name="px_574">596.96dp</dimen>
+    <dimen name="px_575">598.00dp</dimen>
+    <dimen name="px_576">599.04dp</dimen>
+    <dimen name="px_577">600.08dp</dimen>
+    <dimen name="px_578">601.12dp</dimen>
+    <dimen name="px_579">602.16dp</dimen>
+    <dimen name="px_58">60.32dp</dimen>
+    <dimen name="px_580">603.20dp</dimen>
+    <dimen name="px_581">604.24dp</dimen>
+    <dimen name="px_582">605.28dp</dimen>
+    <dimen name="px_583">606.32dp</dimen>
+    <dimen name="px_584">607.36dp</dimen>
+    <dimen name="px_585">608.40dp</dimen>
+    <dimen name="px_586">609.44dp</dimen>
+    <dimen name="px_587">610.48dp</dimen>
+    <dimen name="px_588">611.52dp</dimen>
+    <dimen name="px_589">612.56dp</dimen>
+    <dimen name="px_59">61.36dp</dimen>
+    <dimen name="px_590">613.60dp</dimen>
+    <dimen name="px_591">614.64dp</dimen>
+    <dimen name="px_592">615.68dp</dimen>
+    <dimen name="px_593">616.72dp</dimen>
+    <dimen name="px_594">617.76dp</dimen>
+    <dimen name="px_595">618.80dp</dimen>
+    <dimen name="px_596">619.84dp</dimen>
+    <dimen name="px_597">620.88dp</dimen>
+    <dimen name="px_598">621.92dp</dimen>
+    <dimen name="px_599">622.96dp</dimen>
+    <dimen name="px_6">6.24dp</dimen>
+    <dimen name="px_60">62.40dp</dimen>
+    <dimen name="px_600">624.00dp</dimen>
+    <dimen name="px_601">625.04dp</dimen>
+    <dimen name="px_602">626.08dp</dimen>
+    <dimen name="px_603">627.12dp</dimen>
+    <dimen name="px_604">628.16dp</dimen>
+    <dimen name="px_605">629.20dp</dimen>
+    <dimen name="px_606">630.24dp</dimen>
+    <dimen name="px_607">631.28dp</dimen>
+    <dimen name="px_608">632.32dp</dimen>
+    <dimen name="px_609">633.36dp</dimen>
+    <dimen name="px_61">63.44dp</dimen>
+    <dimen name="px_610">634.40dp</dimen>
+    <dimen name="px_611">635.44dp</dimen>
+    <dimen name="px_612">636.48dp</dimen>
+    <dimen name="px_613">637.52dp</dimen>
+    <dimen name="px_614">638.56dp</dimen>
+    <dimen name="px_615">639.60dp</dimen>
+    <dimen name="px_616">640.64dp</dimen>
+    <dimen name="px_617">641.68dp</dimen>
+    <dimen name="px_618">642.72dp</dimen>
+    <dimen name="px_619">643.76dp</dimen>
+    <dimen name="px_62">64.48dp</dimen>
+    <dimen name="px_620">644.80dp</dimen>
+    <dimen name="px_621">645.84dp</dimen>
+    <dimen name="px_622">646.88dp</dimen>
+    <dimen name="px_623">647.92dp</dimen>
+    <dimen name="px_624">648.96dp</dimen>
+    <dimen name="px_625">650.00dp</dimen>
+    <dimen name="px_626">651.04dp</dimen>
+    <dimen name="px_627">652.08dp</dimen>
+    <dimen name="px_628">653.12dp</dimen>
+    <dimen name="px_629">654.16dp</dimen>
+    <dimen name="px_63">65.52dp</dimen>
+    <dimen name="px_630">655.20dp</dimen>
+    <dimen name="px_631">656.24dp</dimen>
+    <dimen name="px_632">657.28dp</dimen>
+    <dimen name="px_633">658.32dp</dimen>
+    <dimen name="px_634">659.36dp</dimen>
+    <dimen name="px_635">660.40dp</dimen>
+    <dimen name="px_636">661.44dp</dimen>
+    <dimen name="px_637">662.48dp</dimen>
+    <dimen name="px_638">663.52dp</dimen>
+    <dimen name="px_639">664.56dp</dimen>
+    <dimen name="px_64">66.56dp</dimen>
+    <dimen name="px_640">665.60dp</dimen>
+    <dimen name="px_641">666.64dp</dimen>
+    <dimen name="px_642">667.68dp</dimen>
+    <dimen name="px_643">668.72dp</dimen>
+    <dimen name="px_644">669.76dp</dimen>
+    <dimen name="px_645">670.80dp</dimen>
+    <dimen name="px_646">671.84dp</dimen>
+    <dimen name="px_647">672.88dp</dimen>
+    <dimen name="px_648">673.92dp</dimen>
+    <dimen name="px_649">674.96dp</dimen>
+    <dimen name="px_65">67.60dp</dimen>
+    <dimen name="px_650">676.00dp</dimen>
+    <dimen name="px_651">677.04dp</dimen>
+    <dimen name="px_652">678.08dp</dimen>
+    <dimen name="px_653">679.12dp</dimen>
+    <dimen name="px_654">680.16dp</dimen>
+    <dimen name="px_655">681.20dp</dimen>
+    <dimen name="px_656">682.24dp</dimen>
+    <dimen name="px_657">683.28dp</dimen>
+    <dimen name="px_658">684.32dp</dimen>
+    <dimen name="px_659">685.36dp</dimen>
+    <dimen name="px_66">68.64dp</dimen>
+    <dimen name="px_660">686.40dp</dimen>
+    <dimen name="px_661">687.44dp</dimen>
+    <dimen name="px_662">688.48dp</dimen>
+    <dimen name="px_663">689.52dp</dimen>
+    <dimen name="px_664">690.56dp</dimen>
+    <dimen name="px_665">691.60dp</dimen>
+    <dimen name="px_666">692.64dp</dimen>
+    <dimen name="px_667">693.68dp</dimen>
+    <dimen name="px_668">694.72dp</dimen>
+    <dimen name="px_669">695.76dp</dimen>
+    <dimen name="px_67">69.68dp</dimen>
+    <dimen name="px_670">696.80dp</dimen>
+    <dimen name="px_671">697.84dp</dimen>
+    <dimen name="px_672">698.88dp</dimen>
+    <dimen name="px_673">699.92dp</dimen>
+    <dimen name="px_674">700.96dp</dimen>
+    <dimen name="px_675">702.00dp</dimen>
+    <dimen name="px_676">703.04dp</dimen>
+    <dimen name="px_677">704.08dp</dimen>
+    <dimen name="px_678">705.12dp</dimen>
+    <dimen name="px_679">706.16dp</dimen>
+    <dimen name="px_68">70.72dp</dimen>
+    <dimen name="px_680">707.20dp</dimen>
+    <dimen name="px_681">708.24dp</dimen>
+    <dimen name="px_682">709.28dp</dimen>
+    <dimen name="px_683">710.32dp</dimen>
+    <dimen name="px_684">711.36dp</dimen>
+    <dimen name="px_685">712.40dp</dimen>
+    <dimen name="px_686">713.44dp</dimen>
+    <dimen name="px_687">714.48dp</dimen>
+    <dimen name="px_688">715.52dp</dimen>
+    <dimen name="px_689">716.56dp</dimen>
+    <dimen name="px_69">71.76dp</dimen>
+    <dimen name="px_690">717.60dp</dimen>
+    <dimen name="px_691">718.64dp</dimen>
+    <dimen name="px_692">719.68dp</dimen>
+    <dimen name="px_693">720.72dp</dimen>
+    <dimen name="px_694">721.76dp</dimen>
+    <dimen name="px_695">722.80dp</dimen>
+    <dimen name="px_696">723.84dp</dimen>
+    <dimen name="px_697">724.88dp</dimen>
+    <dimen name="px_698">725.92dp</dimen>
+    <dimen name="px_699">726.96dp</dimen>
+    <dimen name="px_7">7.28dp</dimen>
+    <dimen name="px_70">72.80dp</dimen>
+    <dimen name="px_700">728.00dp</dimen>
+    <dimen name="px_701">729.04dp</dimen>
+    <dimen name="px_702">730.08dp</dimen>
+    <dimen name="px_703">731.12dp</dimen>
+    <dimen name="px_704">732.16dp</dimen>
+    <dimen name="px_705">733.20dp</dimen>
+    <dimen name="px_706">734.24dp</dimen>
+    <dimen name="px_707">735.28dp</dimen>
+    <dimen name="px_708">736.32dp</dimen>
+    <dimen name="px_709">737.36dp</dimen>
+    <dimen name="px_71">73.84dp</dimen>
+    <dimen name="px_710">738.40dp</dimen>
+    <dimen name="px_711">739.44dp</dimen>
+    <dimen name="px_712">740.48dp</dimen>
+    <dimen name="px_713">741.52dp</dimen>
+    <dimen name="px_714">742.56dp</dimen>
+    <dimen name="px_715">743.60dp</dimen>
+    <dimen name="px_716">744.64dp</dimen>
+    <dimen name="px_717">745.68dp</dimen>
+    <dimen name="px_718">746.72dp</dimen>
+    <dimen name="px_719">747.76dp</dimen>
+    <dimen name="px_72">74.88dp</dimen>
+    <dimen name="px_720">748.80dp</dimen>
+    <dimen name="px_73">75.92dp</dimen>
+    <dimen name="px_74">76.96dp</dimen>
+    <dimen name="px_75">78.00dp</dimen>
+    <dimen name="px_76">79.04dp</dimen>
+    <dimen name="px_77">80.08dp</dimen>
+    <dimen name="px_78">81.12dp</dimen>
+    <dimen name="px_79">82.16dp</dimen>
+    <dimen name="px_8">8.32dp</dimen>
+    <dimen name="px_80">83.20dp</dimen>
+    <dimen name="px_81">84.24dp</dimen>
+    <dimen name="px_82">85.28dp</dimen>
+    <dimen name="px_83">86.32dp</dimen>
+    <dimen name="px_84">87.36dp</dimen>
+    <dimen name="px_85">88.40dp</dimen>
+    <dimen name="px_86">89.44dp</dimen>
+    <dimen name="px_87">90.48dp</dimen>
+    <dimen name="px_88">91.52dp</dimen>
+    <dimen name="px_89">92.56dp</dimen>
+    <dimen name="px_9">9.36dp</dimen>
+    <dimen name="px_90">93.60dp</dimen>
+    <dimen name="px_91">94.64dp</dimen>
+    <dimen name="px_92">95.68dp</dimen>
+    <dimen name="px_93">96.72dp</dimen>
+    <dimen name="px_94">97.76dp</dimen>
+    <dimen name="px_95">98.80dp</dimen>
+    <dimen name="px_96">99.84dp</dimen>
+    <dimen name="px_97">100.88dp</dimen>
+    <dimen name="px_98">101.92dp</dimen>
+    <dimen name="px_99">102.96dp</dimen>
+    <dimen name="shifting_height">56dp</dimen>
+    <dimen name="shifting_height_bottom_padding_active">10dp</dimen>
+    <dimen name="shifting_height_bottom_padding_inactive">16dp
+    </dimen>
+    <dimen name="shifting_height_top_padding_active">0dp
+    </dimen>
+    <dimen name="shifting_height_top_padding_inactive">10dp
+    </dimen>
+    <dimen name="shifting_icon_badge_grid_height">36dp</dimen>
+    <dimen name="shifting_icon_badge_grid_width">48dp</dimen>
+    <dimen name="shifting_icon_grid">24dp</dimen>
+    <dimen name="shifting_label">14sp</dimen>
+    <dimen name="shifting_max_width_active">168dp</dimen>
+    <dimen name="shifting_max_width_inactive">96dp</dimen>
+    <dimen name="shifting_min_width_active">96dp</dimen>
+    <dimen name="shifting_min_width_inactive">64dp</dimen>
+    <dimen name="shifting_no_title_icon_container_height">42dp</dimen>
+    <dimen name="shifting_no_title_icon_container_width">56dp</dimen>
+    <dimen name="shifting_no_title_icon_height">32dp</dimen>
+    <dimen name="shifting_no_title_icon_width">32dp</dimen>
+    <dimen name="shifting_width_custom_padding">6dp</dimen>
+    <dimen name="small_size_10">10sp</dimen>
+    <dimen name="small_size_11">11sp</dimen>
+    <dimen name="small_size_12">12sp</dimen>
+    <dimen name="small_size_13">13sp</dimen>
+    <dimen name="small_size_14">14sp</dimen>
+    <dimen name="small_size_9">9sp</dimen>
+    <dimen name="text_size_normal">17sp</dimen>
+    <dimen name="text_size_small">15sp</dimen>
+    <string name="Offline_notification_connect">Your account is logged in on another device, please login again</string>
+    <string name="Offline_notification_relogin">Login again</string>
+    <string name="Offline_notification_title">sign out of QLink</string>
+    <string name="Offline_notification_toast">Sign-in information has expired</string>
+    <string name="about_eylink">About</string>
+    <string name="accept">ACCEPT</string>
+    <string name="accessibility_description">开启后的作用： 支持微信功能</string>
+    <string name="account_cancellation_is">Account cancellation is an \nunrecoverable operation</string>
+    <string name="accurately_locate_your">准确定位您的当前位置，为您呈现完整\n的地图信息，并提供更精准路况及导航服务</string>
+    <string name="add">  [Add]button,click to add this application</string>
+    <string name="add_appliacation">Add mobile screen projection application</string>
+    <string name="addedapp">Added to mobile projection app</string>
+    <string name="after_tomorrow">DAT</string>
+    <string name="agree">Agree</string>
+    <string name="agree_and_continue">Agree and continue</string>
+    <string name="already_set_as_desti">Already set as destination</string>
+    <string name="app_name">QLink</string>
+    <string name="are_you_sure_to_delete">Are you sure to delete the account ?</string>
+    <string name="arrive">arrive</string>
+    <string name="arrive1">arrive</string>
+    <string name="arrived">arrived</string>
+    <string name="arrived_text">arrived</string>
+    <string name="authorize">Authorize</string>
+    <string name="authorized">Authorized</string>
+    <string name="calculating">Start (calculating..)</string>
+    <string name="can_be_connected">Can be connected using wireless connectivity</string>
+    <string name="can_redirect_system">Can redirect system settings to ensure smooth use of all functions</string>
+    <string name="cancel">Cancel</string>
+    <string name="cancel_text">Cancel</string>
+    <string name="change">Change</string>
+    <string name="checking_for_update">Checking for update</string>
+    <string name="click_projection">Project mobile phone screen to Dashboard using mobile phone screen projection functions</string>
+    <string name="click_screen_mirroring">Click [Screen Mirroring] To Mirror your phone screen</string>
+    <string name="close">Close</string>
+    <string name="close_projection">Exit Screen Mirroring</string>
+    <string name="complete_activation"> Contact the seller to activate</string>
+    <string name="confirm">Confirm</string>
+    <string name="confirm_disconnect_car">Confirm to disconnect \nfrom the vehicle?</string>
+    <string name="confirm_text">confirm</string>
+    <string name="confirm_the_replacement">Confirm the replacement \ndestination?</string>
+    <string name="confirm_to_disband_your_team">Confirm to disband your team?</string>
+    <string name="confirm_update_name">Confirm</string>
+    <string name="confirm_whether">Confirm whether to go \nto the destination set by \nthe captain</string>
+    <string name="connect">Connected</string>
+    <string name="connect1">Connect </string>
+    <string name="connect_bluetooth">Connect BT</string>
+    <string name="connect_dashboard">Connect Dashboard</string>
+    <string name="connect_timeout">Connection time out,please retry</string>
+    <string name="connected">Connected</string>
+    <string name="connecting">Connecting...</string>
+    <string name="connecting_bluetooth">Connecting</string>
+    <string name="conversion_in_progress">Conversion in progress</string>
+    <string name="copy">Copy</string>
+    <string name="create_team">Create Team</string>
+    <string name="day">d</string>
+    <string name="day1">d</string>
+    <string name="day_expired"> day expired.</string>
+    <string name="defaultscreen"> DEF</string>
+    <string name="delete_account">Delete Account</string>
+    <string name="deny">DENY</string>
+    <string name="destination">Destination </string>
+    <string name="destination_not_set">Destination not set</string>
+    <string name="destination_text">Destination</string>
+    <string name="device_key"> Key ：</string>
+    <string name="device_notconnected">Device not connected</string>
+    <string name="disagree">Cancel</string>
+    <string name="disagree_exit">Disagree and exit</string>
+    <string name="disband_team">Disband team</string>
+    <string name="disconnect">Disconnected</string>
+    <string name="disconnect_bluetooth">Disconnect BT</string>
+    <string name="disconnecting_bluetooth">Disconnecting</string>
+    <string name="distance">Distance</string>
+    <string name="do_you_agree_to">"Do you agree to "</string>
+    <string name="download_text">Download</string>
+    <string name="downloading_text">Downloading</string>
+    <string name="driving_recorder">Driving \nRecorder</string>
+    <string name="driving_recorder_text">View your driving video and photo album</string>
+    <string name="enable">Enable</string>
+    <string name="enable1">Enable</string>
+    <string name="enable_bluetooth">Enable Bluetooth</string>
+    <string name="enable_camera_permission">enable your camera permission to scan QR codes</string>
+    <string name="enable_location_enable_qr">Enable your phone\'s GPS \nTo connecting the device by \nscanning QR-Code</string>
+    <string name="enable_location_permission">Enable Location Permission</string>
+    <string name="enable_location_permission_qr">Enable location permissions \nTo connecting the device by \nscanning QR-Code</string>
+    <string name="enable_setting">Ensure Under Settings Is Open Before Connecting:</string>
+    <string name="enable_wifi_enable_qr">Enable your phone\'s WiFi \nTo connecting the device by \nscanning QR-Code</string>
+    <string name="enable_wifi_enable_qr1">Enable your phone\'s WiFi </string>
+    <string name="enable_your_camera">enable your camera permission to scan QR codes</string>
+    <string name="enabled">Enabled</string>
+    <string name="enablereminders">Enable Reminders</string>
+    <string name="equipment_code"> Device ID：</string>
+    <string name="exit_navigation">Exit Navigation</string>
+    <string name="exit_screen_mirror_link">Exit\nMirroring</string>
+    <string name="exit_screen_mirror_link2">Exit Mirroring</string>
+    <string name="exit_team">Confirm to exit this team?</string>
+    <string name="exit_text">Exit</string>
+    <string name="exit_the_team">Exit the team</string>
+    <string name="exited">Exited</string>
+    <string name="first_again">Please agree the sterms of service and privacy policy first</string>
+    <string name="floating">Floating Window</string>
+    <string name="floating_explain">Enable floating window permission to use navigation and mirroring functions</string>
+    <string name="foot">foot</string>
+    <string name="foot1">foot</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyDpSdat_0H7DgcJEEL_IyTRDe3naN0nJ08</string>
+    <string name="google_maps_service">Google Maps service</string>
+    <string name="got_it">OK</string>
+    <string name="gps_not_available">GPS not available.\nPlease ensure GPS enabled and authorized on your mobile.</string>
+    <string name="hengping">Follow the mobile phone page when the car machine starts this application</string>
+    <string name="horizontalscreen"> SFL</string>
+    <string name="hour">h</string>
+    <string name="hour1">hour</string>
+    <string name="ignoreen">Later</string>
+    <string name="input_up_to">Input up to 36 characters</string>
+    <string name="invite_code">Invite Code</string>
+    <string name="invite_code_copied">Invite Code copied</string>
+    <string name="invite_code_create">Invite Code created</string>
+    <string name="invite_text">Invite</string>
+    <string name="isXufei">Your car navigation service\n has expired\n Whether to renew immediately</string>
+    <string name="join_in">Join in</string>
+    <string name="join_team">Join team</string>
+    <string name="keepphoneon">Tips: \nPlease keep the phone on when using the following functions</string>
+    <string name="km">km</string>
+    <string name="km1">Km</string>
+    <string name="loading">Loading</string>
+    <string name="local_music">Local music</string>
+    <string name="local_title">Local</string>
+    <string name="local_title_two">Local photo album</string>
+    <string name="localmusic_tip">Listen to local music if you want</string>
+    <string name="location">LOCATION</string>
+    <string name="location_explain">Locate your current position accurately , presenting complete map information, and provide more accurate road conditions and navigation services</string>
+    <string name="lockscreen">Lock Screen</string>
+    <string name="lockscreen_tip">Keyguard and power save mode</string>
+    <string name="log_out_account">Log Out Account</string>
+    <string name="log_upload">Log upload</string>
+    <string name="login_agree">I agree to</string>
+    <string name="login_enjoy">Have a nice trip</string>
+    <string name="login_in">Log in and enjoy</string>
+    <string name="login_txt">Continue with Google</string>
+    <string name="logout_will_not_delete">Logout will not delete any data. \nYou can still log in with this account.</string>
+    <string name="m">m</string>
+    <string name="m1">mile</string>
+    <string name="manage_text">Manage</string>
+    <string name="map_fail">Map load fail</string>
+    <string name="me_text">Me</string>
+    <string name="members_text">Members</string>
+    <string name="meter_upgrade">Meter Upgrade</string>
+    <string name="microphone">Microphone</string>
+    <string name="microphone_permission">Microphone permission is required for phone calls and voice features</string>
+    <string name="mile">mile</string>
+    <string name="mile1">mile</string>
+    <string name="minute">min</string>
+    <string name="minute1">min</string>
+    <string name="modify_nickname">Modify Nickname</string>
+    <string name="month">months</string>
+    <string name="more_device">More Device</string>
+    <string name="moren">  Enter the horizontal screen page when the vehicle engine starts this application</string>
+    <string name="motor_id">Motor ID:</string>
+    <string name="my_location">My location</string>
+    <string name="mycar">My Car</string>
+    <string name="navi">Navi</string>
+    <string name="navi_home">Go to Connection page</string>
+    <string name="navi_zhezhao">Connect to Dashboard to use Navigation</string>
+    <string name="navigating">Navigating</string>
+    <string name="nearby_devices">Nearby Devices</string>
+    <string name="need_to_use_your">Need to use your camera to scan the QR code</string>
+    <string name="network_exception">Network exception\nPlease check the network</string>
+    <string name="new_Version">New Version</string>
+    <string name="new_version">New version</string>
+    <string name="new_version1">New version:</string>
+    <string name="newversion">New version</string>
+    <string name="next">Next</string>
+    <string name="no_local_music">No local music</string>
+    <string name="no_log">No log</string>
+    <string name="no_message">No message</string>
+    <string name="no_record">No content</string>
+    <string name="no_results">No results</string>
+    <string name="noapp">No apps added</string>
+    <string name="non_exit_team">Non-existent team</string>
+    <string name="nonet">Network Exception</string>
+    <string name="not_activated"> Your device is not activated </string>
+    <string name="not_connected">Not connected</string>
+    <string name="note_network">Note: Do not disconnect from the network \nduring log upload.</string>
+    <string name="note_projection">Note: When projecting mobile phone screen, please keep the screen on</string>
+    <string name="ok">OK</string>
+    <string name="ok_text">OK</string>
+    <string name="open_projection">Start Screen Mirroring</string>
+    <string name="or_code_is_invalid">The Qr-code Is Invalid</string>
+    <string name="pay_success">pay success</string>
+    <string name="permissions">Please enable permissions downbelow:</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="phone_app">Mobile phone application</string>
+    <string name="photo_title">Photo</string>
+    <string name="planning_route">Planning Route...</string>
+    <string name="planning_route_failed">Route planning failed...</string>
+    <string name="play_music">Play the music in your phone</string>
+    <string name="please_disconnect">Please disconnect the \ninterconnection first</string>
+    <string name="please_login_again">please login again</string>
+    <string name="please_long_press">Please long press the screen and drag the lock icon to unlock outside the circle</string>
+    <string name="please_set_it_to">*Please set it to \'Always\' allow.</string>
+    <string name="please_set_your_nickname">Please set your nickname</string>
+    <string name="press_again">Press again to return homepage</string>
+    <string name="project_mobile_phone_screen_to_Dashboard">Mirror the screen to the dashboard</string>
+    <string name="push_related_information">Push related information such as in app services</string>
+    <string name="qq">添加QQ群</string>
+    <string name="quanyi">Your car enjoys navigation\n service rights</string>
+    <string name="reconnect">Reconnect</string>
+    <string name="recorder_album">Recorder album</string>
+    <string name="recorder_cancel">Cancel</string>
+    <string name="recorder_cancel_download">Confirm to cancel the download?</string>
+    <string name="recorder_confirm">Confirm</string>
+    <string name="recorder_confirm1">confirm</string>
+    <string name="recorder_conversion_in_progress">Conversion in progress...</string>
+    <string name="recorder_corrupted">Corrupted</string>
+    <string name="recorder_data_deletion">Data cannot be recovered \n after deletion</string>
+    <string name="recorder_delete">Delete</string>
+    <string name="recorder_dialog_text">Confirm stoping recording \nto check the recorder \nalbum?</string>
+    <string name="recorder_download_failed">Download failed</string>
+    <string name="recorder_function">recorder function in use</string>
+    <string name="recorder_loading">Loading...</string>
+    <string name="recorder_local_photo">Local photo album</string>
+    <string name="recorder_no_content">No content</string>
+    <string name="recorder_start_recording">Please confirm if you want \n to start recording?</string>
+    <string name="recorder_text">Recorder</string>
+    <string name="recorder_tip">Driving Recorder</string>
+    <string name="recorder_title">Recorder</string>
+    <string name="recorder_title_text">Recorder album</string>
+    <string name="recorder_waiting">Waiting...</string>
+    <string name="remove"> [Remove] button,Click to remove this application immediately</string>
+    <string name="remove_member">Confirm to remove the member?</string>
+    <string name="remove_text">Remove</string>
+    <string name="renewnow">Renew</string>
+    <string name="restart_wifi">Please try restarting your phone WIFI</string>
+    <string name="retry">Retry</string>
+    <string name="retry_upload">Retry (%s)</string>
+    <string name="same_destination">Same destination</string>
+    <string name="scale">Scale</string>
+    <string name="scan_qr">Scan Qrcode</string>
+    <string name="screen_mirror_link">Screen\nMirroring</string>
+    <string name="screen_mirror_link2">Screen Mirroring</string>
+    <string name="screen_projection">Screen Mirroring</string>
+    <string name="screen_size"> Size ：</string>
+    <string name="search_address">search</string>
+    <string name="search_address_link">Search\nAddress</string>
+    <string name="search_failed">Search Failed,please Try Again</string>
+    <string name="seemy">days\nYou can check it in [My]</string>
+    <string name="select_device">Select device</string>
+    <string name="select_from_photo_album">Select from photo album</string>
+    <string name="send_address">Send address to the motor</string>
+    <string name="send_address_vehicle">Send address to the vehicle</string>
+    <string name="send_invite_code">Send Invite Code to friend</string>
+    <string name="service_expired">Service expired</string>
+    <string name="servicetip">Tips</string>
+    <string name="set_as_destination">Set As Destination</string>
+    <string name="set_destination">Destination setting</string>
+    <string name="set_out">set out</string>
+    <string name="setting">Setting</string>
+    <string name="share_location_with_friends">Share location with friends</string>
+    <string name="software_after">before using QLink</string>
+    <string name="software_check">You must read and agree to the</string>
+    <string name="software_fuwu">terms of service</string>
+    <string name="software_haveto">You must agree with our </string>
+    <string name="software_liaojie"> before using it. You have learn how we collect, use, and share your data.  \n\nBy tapping "Agree" to use QLink.</string>
+    <string name="software_welcome">Thanks for using QLink</string>
+    <string name="software_yinsi">"Privacy Policy"</string>
+    <string name="software_yinsi1">privacy policy</string>
+    <string name="start_navi">Start Navigation</string>
+    <string name="start_navigation">Start Navigation</string>
+    <string name="start_projection">Start Screen Mirroring</string>
+    <string name="start_upload">Start (%s)</string>
+    <string name="startfail">Fail</string>
+    <string name="startqi">Start</string>
+    <string name="store">STORE</string>
+    <string name="store_explain">To store user data in local storage in the safest way, and at the same time, obtain mobile phone information to ensure the synchronization of your information</string>
+    <string name="subscribe_google_maps">Subscribe Google Maps service to \ncontinue using navigation function</string>
+    <string name="subscribe_google_maps1">Subscribe Google Maps service to continue using navigation function</string>
+    <string name="system_setting">Settings Modification</string>
+    <string name="system_setting_explain">Enter Settings to make sure all functions are unblocked</string>
+    <string name="system_settings_modification">System settings modification</string>
+    <string name="team_information">Team information</string>
+    <string name="team_is_full">The team is full</string>
+    <string name="team_member">Team members</string>
+    <string name="team_name">Team name</string>
+    <string name="team_overview">Team overview</string>
+    <string name="team_title">Team</string>
+    <string name="team_travel">Team Travel</string>
+    <string name="text_activated">Activated</string>
+    <string name="text_after">After </string>
+    <string name="text_analysis_failed">Analysis failed</string>
+    <string name="text_avatar">Avatar</string>
+    <string name="text_camera">Camera</string>
+    <string name="text_close">Close</string>
+    <string name="text_corrupted">Corrupted</string>
+    <string name="text_deselect_all">Deselect All</string>
+    <string name="text_download">Download</string>
+    <string name="text_edit">Edit</string>
+    <string name="text_my_cancel">Cancel</string>
+    <string name="text_nickname">Nickname</string>
+    <string name="text_not_selected">Not selected</string>
+    <string name="text_notifications">Notifications</string>
+    <string name="text_renew">Renew</string>
+    <string name="text_save">save</string>
+    <string name="text_select">Select</string>
+    <string name="text_select_all">Select All</string>
+    <string name="text_selected">Selected</string>
+    <string name="text_time">Time</string>
+    <string name="text_today">Today</string>
+    <string name="text_user_id">UserID</string>
+    <string name="text_user_id1">User ID</string>
+    <string name="the_current_version_is_the_latest_version">The current version is the latest version</string>
+    <string name="tip"> Notice </string>
+    <string name="tips">Tips</string>
+    <string name="tips_text">After successfully connecting with \nthe instrument equipment \nReuse this feature again</string>
+    <string name="title1">Please use Bluetooth connect phone to car</string>
+    <string name="title2">Search for car Bluetooth device`s name which \nstarting with [ITE_] on your phone</string>
+    <string name="title3">1. Turn on phone and car`s Bluetooth;\n2. Enter "Settings" in your phone, click "Bluetooth", \nthen locate Bluetooth device`s name which starting \nwith the [ITE_]  on the phone and pair it</string>
+    <string name="title4">Keep phone and car`s Bluetooth connected</string>
+    <string name="title_link">Connection</string>
+    <string name="title_mine">My</string>
+    <string name="title_navi">Navigation</string>
+    <string name="title_yueting">悦听</string>
+    <string name="to_accurately_locate">To accurately locate your location and provide \n more accurate road conditions and navigation services \n even when the app is closed or not in use.</string>
+    <string name="to_see_maps_for">To See maps for automatically tracked activities， \nallow BendaOrv to use your location all of the time.</string>
+    <string name="to_setting">To Setting </string>
+    <string name="tomorrow">tom.</string>
+    <string name="tomorrow1">tomorrow</string>
+    <string name="unknow">Unknown</string>
+    <string name="update">Update</string>
+    <string name="update_content">Update content:</string>
+    <string name="upgrade_fail">Upgrade fail</string>
+    <string name="upgrade_failed">Upgrade failed</string>
+    <string name="upgrade_precautions">Points for Attention:</string>
+    <string name="upgrade_precautions_one">① Please ensure that the app is connected to the \ninstrument device;</string>
+    <string name="upgrade_precautions_two">② To prevent malfunctions during the upgrade \nprocess, Don\'t powered off the meter.</string>
+    <string name="upgrade_successful">Upgrade Successful</string>
+    <string name="upgrade_text">Upgrade</string>
+    <string name="upgrading_text">Upgrading</string>
+    <string name="upload_fail">Upload failed!</string>
+    <string name="upload_success">Upload successful!</string>
+    <string name="uploading">Uploading</string>
+    <string name="use_your_location">Use your Location</string>
+    <string name="version">Version</string>
+    <string name="video_title">Video</string>
+    <string name="view_dashboard">Please check on the meter</string>
+    <string name="wait_for_the_meter_to_restart_to_upgrade_reconect">Wait for the meter to restart to \n upgrade, reconnect.</string>
+    <string name="yibiao_ota_upgrade_text">New version release\nPlease operate on phone</string>
+    <string name="you_will_be_offline">You will be offline in the team and unable to receive messages</string>
+    <string name="your_login_session">Your login session is expired,</string>
+    <string name="yxq">Validity period：</string>
+    <style name="ActionSheetDialogStyle" parent="@android:style/Theme.Dialog">
+        <item name="android:windowFrame">@null</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="AnimDialogBottom">
+        
+        <item name="android:windowEnterAnimation">@anim/in_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/out_to_bottom</item>
+    </style>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="BottomFullDialog" parent="@style/Theme.AppCompat.Dialog">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowAnimationStyle">@style/dialog_animation</item>
+        
+        <item name="android:windowFrame">@null</item>
+        
+        <item name="android:windowIsFloating">true</item>
+        
+        <item name="android:windowNoTitle">true</item>
+        
+        <item name="android:windowIsTranslucent">true</item>
+        
+        <item name="android:windowCloseOnTouchOutside">true</item>
+    </style>
+    <style name="CustomDialog" parent="@android:style/Theme.Light.NoTitleBar">
+        
+        
+        
+        <item name="android:windowIsFloating">true</item>
+        
+        
+        
+        <item name="android:windowIsTranslucent">true</item>
+        
+        <item name="android:windowCloseOnTouchOutside">false</item>
+        <item name="android:windowBackground">@color/transparent</item>
+    </style>
+    <style name="ListDialogTheme" parent="android:Theme.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowEnterAnimation">@anim/in_from_bottom</item>
+        <item name="android:windowExitAnimation">@anim/out_to_bottom</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="MyDialog" parent="android:style/Theme.Dialog">
+        
+        <item name="android:windowBackground">@android:color/transparent</item>
+        
+        <item name="android:windowNoTitle">true</item>
+        
+        <item name="android:windowFrame">@null</item>
+        
+        <item name="android:windowIsFloating">true</item>
+        
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+    <style name="MyDialog2" parent="Theme.MaterialComponents.Dialog">
+        <item name="android:background">@android:color/transparent</item> 
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@null</item> 
+    </style>
+    <style name="ProgressBar" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:maxHeight">50dip</item>
+        <item name="android:minHeight">8dip</item>
+        <item name="android:indeterminateOnly">false</item>
+        <item name="android:indeterminateDrawable"> @android:drawable/progress_indeterminate_horizontal </item>
+        <item name="android:progressDrawable">@drawable/progressbar</item>
+    </style>
+    <style name="ZBadgeText" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:textSize">@dimen/px_12</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingRight">@dimen/px_4</item>
+        <item name="android:paddingLeft">@dimen/px_4</item>
+        <item name="android:paddingBottom">@dimen/px_1</item>
+        <item name="android:paddingTop">@dimen/px_1</item>
+        <item name="android:visibility">gone</item>
+    </style>
+    <style name="bottom_normal_text">
+        <item name="android:textColor">@color/bottomText</item>
+        <item name="android:textSize">@dimen/px_12</item>
+    </style>
+    <style name="bottom_selected_text">
+        <item name="android:textColor">@color/bottomTint</item>
+        <item name="android:textSize">@dimen/px_12</item>
+    </style>
+    <style name="dialog_animation" parent="android:Animation">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+    <style name="loading_dialog" parent="android:Theme.Dialog">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowIsTranslucent">false</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowFrame">@null</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="translucent" parent="android:Theme.Translucent">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowActionBar">@null</item>
+    </style>
+    <declare-styleable name="AZSideBarView">
+        
+        <attr name="backgroundColor"/>
+        
+        <attr name="strokeColor"/>
+        
+        <attr name="textColor"/>
+        
+        <attr name="textSize"/>
+        
+        <attr name="selectTextColor"/>
+        
+        <attr name="selectTextSize"/>
+        
+
+
+
+        
+        <attr name="hintCircleRadius"/>
+        <attr name="hintShape"/>
+        
+        <attr name="hintCircleColor"/>
+        
+        <attr name="contentPadding"/>
+        
+        <attr name="barPadding"/>
+        
+        <attr name="barWidth"/>
+    </declare-styleable>
+    <declare-styleable name="AZWaveSideBarView">
+        
+        <attr name="backgroundColor"/>
+        
+        <attr name="strokeColor"/>
+        
+        <attr name="textColor"/>
+        
+        <attr name="textSize"/>
+        
+        <attr name="selectTextColor"/>
+        
+        <attr name="selectTextSize"/>
+        
+
+
+
+        
+        <attr name="hintCircleRadius"/>
+        
+        <attr name="hintCircleColor"/>
+        
+        <attr name="waveColor"/>
+        
+        <attr name="waveRadius"/>
+        
+        <attr name="contentPadding"/>
+        
+        <attr name="barPadding"/>
+        
+        <attr name="barWidth"/>
+    </declare-styleable>
+    <declare-styleable name="AutoCheckView">
+        <attr format="boolean" name="isChecked"/>
+        <attr format="boolean" name="enabled"/>
+    </declare-styleable>
+    <declare-styleable name="CircularProgressView">
+        <attr format="dimension" name="backWidth"/>    
+        <attr format="dimension" name="progWidth"/>    
+        <attr format="color" name="backColor"/>        
+        <attr format="color" name="progColor"/>        
+        <attr format="color" name="progStartColor"/>   
+        <attr format="color" name="progFirstColor"/>   
+        <attr format="integer" name="progress"/>       
+    </declare-styleable>
+    <declare-styleable name="CustomFinderView">
+        <attr format="dimension" name="scan_rect_corner_width"/>
+        <attr format="dimension" name="scan_rect_corner_length"/>
+        <attr format="color" name="scan_rect_corner_color"/>
+        <attr format="color" name="scan_line_color"/>
+        <attr format="reference" name="scan_line_res"/>
+        <attr format="integer" name="scan_line_move_speed"/>
+        <attr format="string" name="scan_tip_text"/>
+        <attr format="dimension" name="scan_tip_text_size"/>
+        <attr format="boolean" name="scan_text_above_rect"/>
+        <attr format="dimension" name="scan_text_padding_rect"/>
+        <attr format="string" name="scan_view_title_text"/>
+        <attr format="string" name="scan_rect_padding_top"/>
+    </declare-styleable>
+    <declare-styleable name="DynamicSoreView">
+        
+        <attr format="reference" name="SoreRadioSelect"/>
+        
+        <attr format="reference" name="SoreRadioUnselected"/>
+        
+        <attr format="integer" name="SoreDistance"/>
+        
+        <attr format="integer" name="SoreNumber"/>
+    </declare-styleable>
+    <declare-styleable name="ImageTextView">
+        <attr format="reference" name="drawable"/>
+        <attr format="dimension" name="drawableWidth"/>
+        <attr format="dimension" name="drawableHeight"/>
+
+        <attr name="position">
+            <flag name="left" value="1"/>
+            <flag name="top" value="2"/>
+            <flag name="right" value="3"/>
+            <flag name="bottom" value="4"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="RadiusCardView">
+        
+        <attr format="dimension" name="rcv_topLeftRadiu"/>
+        
+        <attr format="dimension" name="rcv_topRightRadiu"/>
+        
+        <attr format="dimension" name="rcv_bottomRightRadiu"/>
+        
+        <attr format="dimension" name="rcv_bottomLeftRadiu"/>
+    </declare-styleable>
+    <declare-styleable name="ScrollLayout">
+
+        <attr format="dimension" name="minOffset"/>
+
+        <attr format="dimension" name="maxOffset"/>
+
+        <attr format="dimension" name="exitOffset"/>
+
+        <attr name="mode2">
+            <flag name="open" value="0x0"/>
+            <flag name="close" value="0x1"/>
+            <flag name="exit" value="0x2"/>
+        </attr>
+
+        <attr format="boolean" name="allowHorizontalScroll"/>
+
+        <attr format="boolean" name="isSupportExit"/>
+
+    </declare-styleable>
+    <declare-styleable name="YViewPager">
+        <attr name="orientation">
+            <enum name="vertical" value="0"/>
+            <enum name="horizontal" value="1"/>
+        </attr>
+        <attr format="boolean" name="circulatory"/>
+        <attr format="integer" name="circulationCount"/>
+
+    </declare-styleable>
+    <declare-styleable name="ZBanner">
+        <attr format="boolean" name="zcanLoop"/>
+        <attr format="integer" name="zautoTurningTime"/>
+    </declare-styleable>
+    <declare-styleable name="ZBottomNavigationBar">
+        <attr format="dimension" name="zbnbElevation"/>
+        <attr format="color" name="zbnbActiveColor"/>
+        <attr format="color" name="zbnbInactiveColor"/>
+        <attr format="color" name="zbnbBackgroundColor"/>
+        <attr format="integer" name="zbnbAnimationDuration"/>
+        <attr format="enum" name="zbnbMode">
+            <enum name="zmode_default" value="0"/>
+            <enum name="zmode_fixed" value="1"/>
+            <enum name="zmode_shifting" value="2"/>
+            <enum name="zmode_fixed_no_title" value="3"/>
+            <enum name="zmode_shifting_no_title" value="4"/>
+        </attr>
+        <attr format="enum" name="zbnbBackgroundStyle">
+            <enum name="zbackground_style_default" value="0"/>
+            <enum name="zbackground_style_static" value="1"/>
+            <enum name="zbackground_style_ripple" value="2"/>
+        </attr>
+        <attr format="boolean" name="zbnbAutoHideEnable"/>
+        <attr format="boolean" name="zbnbLabelScaleEnable"/>
+        <attr format="reference" name="zbnbItemTextAppearanceActive"/>
+        <attr format="reference" name="zbnbItemTextAppearanceInactive"/>
+    </declare-styleable>
+    <declare-styleable name="delEditStyle">
+        <attr format="boolean" name="singleLine"/>
+        <attr format="integer" name="maxLen"/>
+        <attr format="string" name="hint"/>
+        <attr format="integer" name="hintTextSize"/>
+        <attr format="color|reference" name="hintTextColor"/>
+        <attr format="integer" name="inputType"/>
+    </declare-styleable>
+    <declare-styleable name="vericationCodeInput">
+
+        <attr format="integer" name="box"/>
+        <attr format="dimension" name="child_h_padding"/>
+        <attr format="dimension" name="child_v_padding"/>
+        <attr format="dimension" name="child_width"/>
+        <attr format="dimension" name="child_height"/>
+        <attr format="dimension" name="padding"/>
+        <attr format="reference" name="box_bg_focus"/>
+        <attr format="reference" name="box_bg_normal"/>
+        <attr format="string" name="inputType2"/>
+    </declare-styleable>
+</resources>

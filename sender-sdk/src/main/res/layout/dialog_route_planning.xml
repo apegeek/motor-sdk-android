@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/sdk_card_background_dark"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="起点"
+        android:textColor="@color/sdk_text_secondary"
+        android:textSize="14sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_start"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_edit_text_dark"
+        android:padding="10dp"
+        android:hint="请输入起点 (默认为我的位置)"
+        android:textColor="@color/sdk_text_primary"
+        android:textColorHint="@color/sdk_text_secondary"
+        android:textSize="16sp"
+        android:singleLine="true"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="终点"
+        android:textColor="@color/sdk_text_secondary"
+        android:textSize="14sp"
+        android:layout_marginBottom="4dp"/>
+        
+    <EditText
+        android:id="@+id/et_end"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_edit_text_dark"
+        android:padding="10dp"
+        android:hint="请输入终点"
+        android:textColor="@color/sdk_text_primary"
+        android:textColorHint="@color/sdk_text_secondary"
+        android:textSize="16sp"
+        android:singleLine="true"/>
+
+</LinearLayout>
